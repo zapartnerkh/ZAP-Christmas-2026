@@ -36,3 +36,4 @@ The ZAP wordmark in the header is a text placeholder. Replace it with the approv
 
 ## Deployment
 Deploy to Vercel or Cloudflare after testing. For a company subdomain such as `christmas.zapartner.com`, configure DNS only after the domain owner approves it.
+# ZAP-Christmas-2026
